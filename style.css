@@ -65,4 +65,7 @@ body:has(nav a[aria-current="page"][href="../day-03/"]) .rmap button[data-indice
 body:has(nav a[aria-current="page"][href="../day-03/"]) .rmap button[data-indices="6"]{margin-left:-7px;margin-top:10px}
 body:has(nav a[aria-current="page"][href="../day-04/"]) .rmap button[data-indices="0,2"]{margin-left:-11px;margin-top:8px}
 body:has(nav a[aria-current="page"][href="../day-04/"]) .rmap button[data-indices="3"]{margin-left:10px;margin-top:-8px}
+body:has(nav a[aria-current="page"][href="../day-04/"]) .rmap button[data-indices="1"]{margin-top:-6px}
+body:has(nav a[aria-current="page"][href="../day-04/"]) .rmap button[data-indices="2"]{margin-top:6px}
+body:has(nav a[aria-current="page"][href="../day-09/"]) main>article{display:none}
 @media(max-width:480px){.route-player .rmap .rpin{min-width:18px;min-height:18px;line-height:15px;padding:0 3px;font-size:10px}.route-player .rmap .rslider{width:10px;height:10px}}
