@@ -57,3 +57,12 @@ summary{padding:3px 0}
  .flow span{padding:4px 7px}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+/* Keep numbered map pins compact; the stop list remains the large touch target. */
+.route-player .rmap .rpin{min-width:22px;min-height:22px;padding:0 4px;font-size:11px;line-height:18px;border-width:1px;box-shadow:0 0 0 1px white}
+.route-player .rmap .rslider{width:12px;height:12px}
+body:has(nav a[aria-current="page"][href="../day-03/"]) .rmap button[data-indices="5"]{margin-left:9px;margin-top:-12px}
+body:has(nav a[aria-current="page"][href="../day-03/"]) .rmap button[data-indices="6"]{margin-left:-7px;margin-top:10px}
+body:has(nav a[aria-current="page"][href="../day-04/"]) .rmap button[data-indices="0,2"]{margin-left:-11px;margin-top:8px}
+body:has(nav a[aria-current="page"][href="../day-04/"]) .rmap button[data-indices="3"]{margin-left:10px;margin-top:-8px}
+@media(max-width:480px){.route-player .rmap .rpin{min-width:18px;min-height:18px;line-height:15px;padding:0 3px;font-size:10px}.route-player .rmap .rslider{width:10px;height:10px}}
